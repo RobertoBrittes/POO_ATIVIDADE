@@ -5,6 +5,11 @@ public abstract class Ingresso {
         this.preco = preco;
     }
 
-    public int getPreco() {return preco;}
-    public void setPreco(int preco) {this.preco = preco;}
+    public int getPreco() {
+        return preco;
+    }
+
+    public void setPreco(int preco) {   
+        this.preco = preco;
+    }
 }
